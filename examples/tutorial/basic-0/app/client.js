@@ -1,5 +1,3 @@
-// TODO: replace path once the package is published.
-//
 // Before running this script, make sure to run `yarn && yarn build` inside
 // the `ts` directory.
 const anchor = require('../../../../ts');
