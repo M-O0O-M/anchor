@@ -1,12 +1,12 @@
 [package]
-name = "basic-program"
+name = "constraints-program"
 version = "0.1.0"
-description = "Basic example"
+description = "An example illustrating anchor constraints"
 edition = "2018"
 
 [lib]
 crate-type = ["cdylib"]
-name = "basic_program"
+name = "cosntraints_program"
 
 [dependencies]
 borsh = { git = "https://github.com/project-serum/borsh", branch = "serum", features = ["serum-program"] }
