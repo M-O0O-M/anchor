@@ -16,3 +16,4 @@ default = []
 
 [dependencies]
 anchor-lang = { path = "../../../../lang" }
+misc2 = { path = "../misc2", features = ["cpi"] }
